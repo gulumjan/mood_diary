@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Как ваше настроение?"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:layout_marginBottom="24dp"/>
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="4dp"
+            android:layout_marginBottom="16dp">
+
+            <RadioGroup
+                android:id="@+id/radioGroupMood"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <RadioButton
+                    android:id="@+id/rbExcellent"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="😄 Отлично"
+                    android:textSize="18sp"
+                    android:padding="12dp"/>
+
+                <RadioButton
+                    android:id="@+id/rbGood"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="🙂 Хорошо"
+                    android:textSize="18sp"
+                    android:padding="12dp"/>
+
+                <RadioButton
+                    android:id="@+id/rbOkay"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="😐 Нормально"
+                    android:textSize="18sp"
+                    android:padding="12dp"/>
+
+                <RadioButton
+                    android:id="@+id/rbBad"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="😔 Плохо"
+                    android:textSize="18sp"
+                    android:padding="12dp"/>
+
+                <RadioButton
+                    android:id="@+id/rbTerrible"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="😢 Ужасно"
+                    android:textSize="18sp"
+                    android:padding="12dp"/>
+
+            </RadioGroup>
+        </com.google.android.material.card.MaterialCardView>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Заметка (необязательно)"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:layout_marginBottom="8dp"/>
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="4dp"
+            android:layout_marginBottom="24dp">
+
+            <EditText
+                android:id="@+id/etNote"
+                android:layout_width="match_parent"
+                android:layout_height="150dp"
+                android:gravity="top|start"
+                android:hint="Что произошло сегодня?"
+                android:padding="16dp"
+                android:background="@android:color/white"
+                android:textSize="16sp"/>
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSave"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:text="Сохранить"
+            android:textSize="18sp"
+            app:cornerRadius="12dp"
+            app:backgroundTint="#4CAF50"/>
+
+    </LinearLayout>
+</ScrollView>
