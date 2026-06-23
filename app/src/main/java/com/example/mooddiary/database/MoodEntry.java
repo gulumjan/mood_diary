@@ -5,7 +5,6 @@ import androidx.room.PrimaryKey;
 
 @Entity(tableName = "mood_entries")
 public class MoodEntry {
-
     @PrimaryKey(autoGenerate = true)
     private int id;
 
